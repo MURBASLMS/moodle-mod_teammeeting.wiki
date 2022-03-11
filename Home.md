@@ -7,7 +7,7 @@ Includes:
 * Online meeting organiser defined on-demand on first access to activity
 * Backup & restore supported
 * capability mod/meeting:presentmeeting to flag who can be a presenter (accessallgroups for teaching roles required)
-* Flag and synchronise users with above capability as meeting attendees with role presenter
+* Flag and synchronise users with above capability as meeting attendees with role presenter - also syncs new group members.
 * CLI to debug an meeting instance - shows session info, organiser, presenters, attendees
 
 Note: currently (march 22) session organisers can manage break out groups in the session, presenters cannot, hence the need to set organiser. Once set this cannot be changed.
