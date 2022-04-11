@@ -8,7 +8,10 @@ Includes:
 * Backup & restore supported
 * capability mod/meeting:presentmeeting to flag who can be a presenter (accessallgroups for teaching roles required)
 * Flag and synchronise users with above capability as meeting attendees with role presenter - also syncs new group members.
+* Option to include a course shortname prefix to sessions - useful for students and teachers for identifying in Teams, for recordings, and for reporting in Azure.
 * CLI to debug an meeting instance - shows session info, organiser, presenters, attendees
+
+TODO: attendance reporting
 
 Note: currently (march 22) session organisers can manage break out groups in the session, presenters cannot, hence the need to set organiser. Once set this cannot be changed.
 
