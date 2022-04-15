@@ -15,6 +15,14 @@ TODO: attendance reporting
 
 Note: currently (march 22) session organisers can manage break out groups in the session, presenters cannot, hence the need to set organiser. Once set this cannot be changed.
 
+## 0365 integration dependency
+
+Relies on having the o365 local plugin libraries installed and configured.
+
+See:
+-Online meeting permissions
+-Allow applications to access online meetings on behalf of a user - powershell script to apply permissions globally.
+
 ## Groups
 
 Setting the entire course enrolment is sometimes useful but poses a problem when a session’s context is for a specific group in moodle, for example when one group’s assessment is being discussed before another has completed. If all students in a unit are attendees of a session then they will be able to see the chat and recording of a session in Teams.
